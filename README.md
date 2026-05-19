@@ -88,58 +88,7 @@
   ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white)
 
   ---
-
-  ## 🚀 Featured Projects
-
-  > 🔨 *Real-world projects I'm building to sharpen my skills*
-
-  <table>
-    <tr>
-      <td width="50%">
-        <h3 align="center">📒 Contact Book App</h3>
-        <div align="center">
-          <a href="https://github.com/abdullaharain-codes/contact-book-app" target="_blank">
-            <img src="https://github-readme-stats.vercel.app/api/pin/?username=abdullaharain-codes&repo=contact-book-app&theme=tokyonight&hide_border=true&title_color=a78bfa&icon_color=a78bfa&text_color=c9d1d9&bg_color=0d1117" />
-          </a>
-          <p align="center"><em>A full-stack web app to add, update, search & delete contacts. Built with a React frontend, Flask REST API backend, and MySQL for persistent storage.</em></p>
-          <p>
-            <img src="https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white" />
-            <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" />
-            <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" />
-          </p>
-        </div>
-      </td>
-      <td width="50%">
-        <h3 align="center">🎓 Student Management System</h3>
-        <div align="center">
-          <a href="https://github.com/abdullaharain-codes/Student-mangement-system" target="_blank">
-            <img src="https://github-readme-stats.vercel.app/api/pin/?username=abdullaharain-codes&repo=Student-mangement-system&theme=tokyonight&hide_border=true&title_color=a78bfa&icon_color=a78bfa&text_color=c9d1d9&bg_color=0d1117" />
-          </a>
-          <p align="center"><em>A backend-powered system to manage student records with full CRUD operations. Features enrollment tracking, grade management, and a MySQL database via Flask.</em></p>
-          <p>
-            <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
-            <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" />
-            <img src="https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white" />
-          </p>
-        </div>
-      </td>
-    </tr>
-  </table>
-
-  ---
-
-  ## 📊 GitHub Stats
-
-  <div align="center">
-
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=abdullaharain-codes&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&title_color=a78bfa&icon_color=a78bfa&text_color=c9d1d9&bg_color=0d1117" />
-  &nbsp;&nbsp;
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=abdullaharain-codes&layout=compact&theme=tokyonight&hide_border=true&title_color=a78bfa&text_color=c9d1d9&bg_color=0d1117" />
-
-  </div>
-
-  ---
-
+  
   ## 🔥 Streak & Contributions
 
   <div align="center">
